@@ -1,0 +1,61 @@
+
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=JetBrains+Mono:ital,wght@0,400;0,500;1,400&display=swap');
+
+:root {
+  --background: #111623;
+  --background-deep: #0d111c;
+  --background-card: #151c2a;
+
+  --text-primary: #e9edf5;
+  --text-secondary: #7f8ca1;
+  --text-muted: #4e5c72;
+
+  --blue: #3a75d8;
+  --blue-muted: #59729d;
+
+  --border: rgba(233, 237, 245, 0.1);
+  --border-soft: rgba(233, 237, 245, 0.08);
+
+  --page-padding: 22px;
+
+  --font-display: 'EB Garamond', serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+  --font-code: 'JetBrains Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--background);
+  color: var(--text-primary);
+  font-family: Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}

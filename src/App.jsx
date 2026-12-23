@@ -13,7 +13,7 @@ const flowers = [
     family: 'Rosaceae',
     color: 'CRIMSON',
     season: 'SPRING — SUMMER',
-    image: '/images/Rose_Blossom_Closeup.jpg',
+    image: `${import.meta.env.BASE_URL}images/Rose_Blossom_Closeup.jpg`,
     message: 'I love you.',
   },
   {
@@ -22,7 +22,7 @@ const flowers = [
     family: 'Orchidaceae',
     color: 'VIOLET',
     season: 'YEAR-ROUND',
-    image: '/images/Ban_Ki-Moon_Orchid_Flower.jpg',
+    image: `${import.meta.env.BASE_URL}images/Ban_Ki-Moon_Orchid_Flower.jpg`,
     message: 'You are rare and refined.',
   },
   {
@@ -31,7 +31,7 @@ const flowers = [
     family: 'Asteraceae',
     color: 'WHITE',
     season: 'SPRING — AUTUMN',
-    image: '/images/Pâquerette_(Bellis_perennis).jpg',
+    image: `${import.meta.env.BASE_URL}images/Pâquerette_(Bellis_perennis).jpg`,
     message: 'My intentions are sincere.',
   },
   {
@@ -40,7 +40,7 @@ const flowers = [
     family: 'Nelumbonaceae',
     color: 'PALE PINK',
     season: 'SUMMER',
-    image: '/images/Nelumno_nucifera_open_flower.jpg',
+    image: `${import.meta.env.BASE_URL}images/Nelumno_nucifera_open_flower.jpg`,
     message: 'Let the past be forgotten.',
   },
   {
@@ -49,8 +49,8 @@ const flowers = [
     family: 'Cactaceae',
     color: 'WHITE',
     season: 'SUMMER — AUTUMN',
-    image: '/images/Flower_Queen_Of_The_Night__Epiphyllum_Oxypetalum_.jpg',
-    message: 'Midnight hour.',
+    image: `${import.meta.env.BASE_URL}images/Flower_Queen_Of_The_Night__Epiphyllum_Oxypetalum_.jpg`,
+    message: 'Hour.',
   },
   {
     name: 'CHERRY BLOSSOMS',
@@ -58,7 +58,7 @@ const flowers = [
     family: 'Rosaceae',
     color: 'PALE PINK',
     season: 'SPRING',
-    image: '/images/Cherry_Blossoms_in_Helsinki_Finland_2026_02.jpg',
+    image: `${import.meta.env.BASE_URL}images/Cherry_Blossoms_in_Helsinki_Finland_2026_02.jpg`,
     message: 'Let us meet.',
   },
   {
@@ -67,7 +67,7 @@ const flowers = [
     family: 'Rubiaceae',
     color: 'WHITE',
     season: 'SPRING — SUMMER',
-    image: '/images/Gardenia_Jasminoides_Flower.jpg',
+    image: `${import.meta.env.BASE_URL}images/Gardenia_Jasminoides_Flower.jpg`,
     message: 'Garden.',
   },
   {
@@ -76,8 +76,8 @@ const flowers = [
     family: 'Solanaceae',
     color: 'WHITE',
     season: 'SUMMER — AUTUMN',
-    image: '/images/Night-blooming_jasmine_(Cestrum_nocturnum_).jpg',
-    message: 'Midnight hour.',
+    image: `${import.meta.env.BASE_URL}images/Night-blooming_jasmine_(Cestrum_nocturnum_).jpg`,
+    message: 'Midnight.',
   },
 ]
 
